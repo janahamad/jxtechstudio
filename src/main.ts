@@ -3,7 +3,9 @@ import { setupShaderBackground } from './shader-background'
 
 document.addEventListener('DOMContentLoaded', () => {
   if (document.getElementById('hero')) {
-    setupShaderBackground()
+    // Wait for load so the shader doesn't compete with the first paint
+    if (document.readyState === 'complete') setupShaderBackground()
+    else window.addEventListener('load', setupShaderBackground, { once: true })
   }
   setupNavbar()
   setupMobileMenu()
