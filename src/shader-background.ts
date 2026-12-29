@@ -104,6 +104,8 @@ export function setupShaderBackground() {
   try {
     const canvas = document.createElement('canvas')
     canvas.id = 'shader-bg'
+    // Decoration only, so keep it out of the accessibility tree
+    canvas.setAttribute('aria-hidden', 'true')
     // z-index: -1 on a fixed-position element is a known GPU-compositing
     // trap: some hardware compositors place it behind the page's own
     // painted background layer entirely, rather than just behind normal

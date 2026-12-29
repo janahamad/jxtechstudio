@@ -76,7 +76,7 @@
 
         <form id="contact-form" class="p-6 md:p-10 rounded-3xl glass border border-white/10 space-y-8" novalidate>
             <fieldset>
-                <legend class="text-lg font-bold mb-4">What can we help you with?</legend>
+                <legend class="text-lg font-bold mb-4"><h2>What can we help you with?</h2></legend>
                 <!-- Values are sent to the API and must match SERVICES in server/server.js -->
                 <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
                     <label class="cursor-pointer">
@@ -151,7 +151,10 @@
             <div id="form-status" role="status" aria-live="polite" class="hidden p-4 rounded-xl"></div>
         </form>
 
-        <p class="mt-10 text-gray-400">Prefer email? Write to us at <a href="mailto:info@jxtechstudio.com" class="text-studio-link underline font-medium">info@jxtechstudio.com</a>.</p>
+        <div class="mt-10 text-gray-400">
+            <h2 class="inline">Prefer email?</h2>
+            <p class="inline">Write to us at <a href="mailto:info@jxtechstudio.com" class="text-studio-link underline font-medium">info@jxtechstudio.com</a>.</p>
+        </div>
     </main>
 
     <footer class="py-12 border-t border-white/5 px-6 bg-studio-primary">
