@@ -98,6 +98,9 @@ body {
   --color-studio-primary: #0f172a;
   --color-studio-secondary: #1e293b;
   --color-studio-accent: #3b82f6;
+  --color-studio-cta: #2563eb;
+  --color-studio-cta-hover: #1d4ed8;
+  --color-studio-link: #60a5fa;
 
   --animate-gradient-shift: gradient-shift 18s ease infinite;
   --animate-fade-in-up: fade-in-up 0.6s ease-out both;
